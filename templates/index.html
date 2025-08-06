@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anamnese App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header-section">
+            <h1>Anamnese Erfassung</h1>
+            
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-button active" onclick="showTab('a2app')">A2 Anamnese</button>
+                <button class="tab-button" onclick="showTab('a1app')">A1 Daten (Ansicht)</button>
+            </div>
+            
+            <div class="patient-info">
+                <div class="patient-field">
+                    <label for="patient-id">Patienten-ID</label>
+                    <input type="text" id="patient-id" placeholder="z.B. P12345" value="P12345">
+                </div>
+                <div class="patient-field">
+                    <label for="patient-name">Name</label>
+                    <input type="text" id="patient-name" placeholder="Vor- und Nachname">
+                </div>
+                <div class="patient-field">
+                    <label for="patient-birthdate">Geburtsdatum</label>
+                    <input type="date" id="patient-birthdate" onchange="calculateAge()">
+                </div>
+                <div class="patient-field">
+                    <label for="patient-age">Alter</label>
+                    <div class="age-display" id="patient-age">-</div>
+                </div>
+                <div class="patient-field">
+                    <label for="patient-plz">PLZ</label>
+                    <input type="text" id="patient-plz" placeholder="PLZ" maxlength="5">
+                </div>
+                <div class="patient-field">
+                    <label for="patient-city">Stadt</label>
+                    <input type="text" id="patient-city" placeholder="Stadt">
+                </div>
+                <div class="patient-field">
+                    <label for="patient-insurance">Versicherung</label>
+                    <select id="patient-insurance">
+                        <option value="">Bitte wählen</option>
+                        <option value="GKV">GKV (Gesetzlich)</option>
+                        <option value="PKV">PKV (Privat)</option>
+                        <option value="Selbstzahler">Selbstzahler</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <!-- A2App Tab Content -->
+        <div id="a2app-tab" class="tab-content active">
+            <div id="loading" class="loading">Lade Anamnese-Daten...</div>
+            <div id="sections-container" style="display: none;"></div>
+        </div>
+        
+        <!-- A1App Tab Content -->
+        <div id="a1app-tab" class="tab-content">
+            <div id="a1app-loading" class="loading">Lade A1App-Daten...</div>
+            <div id="a1app-container" style="display: none;"></div>
+        </div>
+    </div>
+
+    <!-- Save Button (тільки для A2App) -->
+    <button class="save-button" id="save-button" onclick="saveData()">Speichern</button>
+
+    <!-- Popup -->
+    <div class="overlay" onclick="closePopup()"></div>
+    <div class="popup">
+        <div class="popup-header">
+            <div class="popup-title" id="popup-title"></div>
+            <button class="popup-close" onclick="closePopup()">×</button>
+        </div>
+        <div class="popup-content" id="popup-content"></div>
+    </div>
+
+    <script>
+        // Alter berechnen
+        function calculateAge() {
+            const birthdate = document.getElementById('patient-birthdate').value;
+            const ageDisplay = document.getElementById('patient-age');
+            
+            if (birthdate) {
+                const today = new Date();
+                const birth = new Date(birthdate);
+                let age = today.getFullYear() - birth.getFullYear();
+                const monthDiff = today.getMonth() - birth.getMonth();
+                
+                if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birth.getDate())) {
+                    age--;
+                }
+                
+                ageDisplay.textContent = age + ' Jahre';
+            } else {
+                ageDisplay.textContent = '-';
+            }
+        }
+    </script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+    <div class="nav-sidebar collapsed" id="nav-sidebar">
+        <button class="nav-toggle" onclick="toggleNavSidebar()">☰</button>
+        <div class="nav-title">Schnellzugriff</div>
+        <div class="nav-items">
+            <a href="#section-körperliche_untersuchung" class="nav-item" data-section="Körperliche Untersuchung">
+                <div class="nav-icon">🏥</div>
+                <span class="nav-text">Körperliche Untersuchung</span>
+            </a>
+            <a href="#section-haare" class="nav-item" data-section="Haare">
+                <div class="nav-icon">💇</div>
+                <span class="nav-text">Haare</span>
+            </a>
+            <a href="#section-iris" class="nav-item" data-section="Iris">
+                <div class="nav-icon">👁️</div>
+                <span class="nav-text">Iris</span>
+            </a>
+            <a href="#section-zunge" class="nav-item" data-section="Zunge">
+                <div class="nav-icon">👅</div>
+                <span class="nav-text">Zunge</span>
+            </a>
+            <a href="#section-frz" class="nav-item" data-section="FRZ">
+                <div class="nav-icon">📊</div>
+                <span class="nav-text">FRZ</span>
+            </a>
+            <a href="#section-ernährung" class="nav-item" data-section="Ernährung">
+                <div class="nav-icon">🍎</div>
+                <span class="nav-text">Ernährung</span>
+            </a>
+            <a href="#section-repertorisation" class="nav-item" data-section="Repertorisation">
+                <div class="nav-icon">📋</div>
+                <span class="nav-text">Repertorisation</span>
+            </a>
+        </div>
+    </div>
+    
+</body>
+</html>
