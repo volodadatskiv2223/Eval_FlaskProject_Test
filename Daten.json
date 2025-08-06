@@ -1,0 +1,1315 @@
+[
+  {
+    "name": "Körperliche Untersuchung",
+    "items": [
+      {
+        "id": "koerpergroesse_in_cm",
+        "merkmal": "Körpergröße in cm",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [],
+        "antwort": "167",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "gewicht_in_kg__in_schluepfer_und__bh",
+        "merkmal": "Gewicht in kg  in Schlüpfer und  BH",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [],
+        "antwort": "67",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bauchumfang_cm",
+        "merkmal": "Bauchumfang [cm]",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "hueftumfang_cm",
+        "merkmal": "Hüftumfang [cm]",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Definition: Hüftumfang optimal 10cm größer wie Bauchumfang 10cm kleiner wie Hüftumfang",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "oberschenkelumfang_cm",
+        "merkmal": "Oberschenkelumfang [cm]",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": " ",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "blutabnahme_immer_im_liegen_nuechtern_\n",
+        "merkmal": "Blutabnahme immer im Liegen, nüchtern \n",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "nur Info",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Nach Einstich sofort Stauschlauch öffnen.\nSonst Manipulation der Erythrozyten!\nAbweichungen vermerken: \nz.B doch Frühstück\n5 Tage zuvor keine Nahrungsergänzung;\nkein Öl pur, keine Darmbakterien, \närztlich verordnete Medikamnete ja",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "blutdruck_rr",
+        "merkmal": "Blutdruck RR:",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Hypertonie ab 140 : 100\n Patient muss zur RR-Kontrolle Zuhause aufgefordert werden.",
+        "infoTherapeut": "0"
+      }
+    ]
+  },
+  {
+    "name": "Haare",
+    "items": [
+      {
+        "id": "duenne_oder_trockene_haare",
+        "merkmal": "Dünne oder trockene Haare?",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "dünn",
+          "trocken",
+          "ohne Befund"
+        ],
+        "antwort": "dünn",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:  \n1. Schilddrüsenunterfunktion \n2. B-Vitaminmangel \n3. Biotinmangel.",
+        "infoTherapeut": "Zusatz-Laborwert:\n1. Biotin [Blut-Synlab]\nStandard-Laborwert\n2. B6, B12, Folsäure: [Blut-Synlab]"
+      },
+      {
+        "id": "haarausfall",
+        "merkmal": "Haarausfall",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "ja, Haarausfall",
+          "ohne Befund"
+        ],
+        "antwort": "1",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Schilddrüsenunterfunktion,\n2. B-Vitaminmangel\n3. Biotinmangel.\n4. Schwermettalle, Giftstoffe blockieren die Mineralstoffversorgung der Haarwurzel \n5. Schock, Trauma",
+        "infoTherapeut": "Zusatz-Laborwert:\n1. Biotin [Blut, Synlab]\n2. Schwermetalltest/ Haarmineralanalyse [Microtrace]\nStandard-Laborwert\n1. B6, B12 Folsäure: [Blut-Synlab]\n"
+      },
+      {
+        "id": "juckende_kopfhaut",
+        "merkmal": "Juckende Kopfhaut",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "ja, juckend",
+          "ohne Befund"
+        ],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Histaminintoleranz\n2. Hormondysbalance\n3. Nebenwirkung Medikamente ",
+        "infoTherapeut": "Zusatz-Laborwert:\n1. IgG Lebensmitteltest: Lebensmittelallergien testen [Pro-Immun]\nStandard-Laborwert\n1. Histamin [Blut-Synlab]\n2. Diaminoxidase [Blut-Synlab]\n"
+      }
+    ]
+  },
+  {
+    "name": "Iris",
+    "items": [
+      {
+        "id": "tophi",
+        "merkmal": "Tophi",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "ohne Befund",
+          "1-2 Tophis",
+          "2-3 Tophis",
+          "mehr als 3"
+        ],
+        "antwort": "1-2 Tophis",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen",
+        "infoTherapeut": "mögliche Ursache:\n1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen"
+      },
+      {
+        "id": "krampfringe",
+        "merkmal": "Krampfringe",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [],
+        "antwort": "1 Ring",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:n:\n1. Unterversorgung der jeweils zugeordneten Organe, siehe Lehrtafel Irisdiagnostik",
+        "infoTherapeut": "Organzugehörigkeit analysieren und im Symptomblatt eintragen"
+      },
+      {
+        "id": "schleier_trueb_direkt_ueber_iris",
+        "merkmal": "Schleier trüb direkt über Iris",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [],
+        "antwort": "leicht trüb",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen: \n1. Degeneration stärker als Regeneration\n2. verdacht Organschwäche länger als 3 Jahre ",
+        "infoTherapeut": "stark ausgeprägte Degeneration"
+      },
+      {
+        "id": "skleren_gelblich",
+        "merkmal": "Skleren gelblich",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [],
+        "antwort": "gelbliche Stellen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Leberentgiftungsschwäche\n2. Bilirubin wird nicht ausreichend abgebaut\n",
+        "infoTherapeut": "Standard-Laborwerte:\n1. ALT, AST, GGT, LDH 5, Bilirubin gesamt, alkalische Phosphatase  [Synlab-Blut]"
+      },
+      {
+        "id": "schwarze_toxine",
+        "merkmal": "schwarze Toxine",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [],
+        "antwort": "2 Toxine",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. hochtoxische Entoxine in den kleinen Blutkapillaren",
+        "infoTherapeut": "Zusatz-Laborwerte:\n1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen\nStandard-Laborwerte:\n2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen\nDiagrammpunkte:\n1. pathologische Darmbakterien --> toxische Darmgase --> Toxinbelastung der Leber"
+      },
+      {
+        "id": "muche_volant",
+        "merkmal": "muche volant",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [],
+        "antwort": "ja",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache: \n1. Hinweis auf Parasiten im Körper",
+        "infoTherapeut": "Zusatz-Laborwerte:\n1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen\nStandard-Laborwerte:\n2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen\n"
+      }
+    ]
+  },
+  {
+    "name": "Zunge",
+    "items": [
+      {
+        "id": "zahneindruecke__am_seitlichen_zungenrand",
+        "merkmal": "Zahneindrücke  am seitlichen Zungenrand",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "zu sehen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Leberbelastung\n2. Leberentgiftungsschwäche\n3. Blutwerte GGT, AST, ALT außerhalb der Norm",
+        "infoTherapeut": "Standard-Laborwerte:\n1. GGT, AST, ALT [Synlab-Blut]"
+      },
+      {
+        "id": "weisser_belag",
+        "merkmal": "weißer Belag",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "zu sehen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. degenerierte Darmflora\n2. Stoffwechselschwäche",
+        "infoTherapeut": "Standard-Laborwerte:\n1. Stuhldiagnostik Pflicht "
+      },
+      {
+        "id": "rote_lackzunge",
+        "merkmal": "rote Lackzunge",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "zu sehen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. B-Vitaminmangel\n2. Anämie (Blutarmut)",
+        "infoTherapeut": "Zusatz-Laborwerte:\n1. Vitamin-B Profil [Blut, Synlab außerhalb Standard]\nWichtige Info:\n2. Atrophie der Zungenkappilaren --> Parästhesien, Zungenbrennen\n3. Leberzirrhose"
+      },
+      {
+        "id": "zungen_diagnostik_vergroesserte_zunge",
+        "merkmal": "Zungen Diagnostik: vergrößerte Zunge",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ohne Befund",
+          "zu sehen",
+          "stark zu sehen",
+          "sehr stark zu sehen"
+        ],
+        "antwort": "stark zu sehen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Schilddrüsenunterfunktion",
+        "infoTherapeut": "Zusatz-Laborwerte: \n1. Schilddrüsenpofil [Synlab-Blut]\nHandout:\n2. Handout Zyklus-Temperaturkurve"
+      },
+      {
+        "id": "zungen_diagnostik_zyanotisch",
+        "merkmal": "Zungen Diagnostik: zyanotisch",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [],
+        "antwort": "stark zu sehen",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursachen:\n1. Sauerstoffmangel im gesamten Soffwechsel\n2. Durchblutungsschwäche\n3. ausgeprägter Toxinstau ",
+        "infoTherapeut": "Zusatz-Laborwerte: \n1. Lactat/Pyruvat-Ratio [Synlab-Blut]\n2. M2PK [Synlab-Blut]"
+      }
+    ]
+  },
+  {
+    "name": "FRZ",
+    "items": [
+      {
+        "id": "leber",
+        "merkmal": "Leber",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Entgiftungsschwäche Leber",
+        "infoTherapeut": "Standard-Laborwerte:\n1. ALT, AST, GGT, LDH 5 Isoenzyme, B6 [Synlab-Blut]"
+      },
+      {
+        "id": "gallengang",
+        "merkmal": "Gallengang",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Gallensteine\n2. Gallenabflussbehinderung ",
+        "infoTherapeut": "Standard-Laborwerte:\n1. alk. Phosphatase [Synlab-Blut]\n2. Gallensäuren, Fett [Enterosan-Stuhl]"
+      },
+      {
+        "id": "darm",
+        "merkmal": "Darm",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "7",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "7",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Darmentzündung\n2. silent immflamation",
+        "infoTherapeut": "Standard-Laborwerte:\n1. Zonulin, Alpha 1, sekr. IgA, ß-Defensin, Darmflora [Enterosan-Stuhl]"
+      },
+      {
+        "id": "nebennierenrinde_nnr",
+        "merkmal": "Nebennierenrinde NNR",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Erschöpfungssyndrom der Stresshormone",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "eierstoecke___ovarien_lateral_bei_frauen",
+        "merkmal": "Eierstöcke / Ovarien (lateral) (bei Frauen)",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. hormonelle Dysbalance",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "uterus_gebaermutter_medial_bei_frauen_",
+        "merkmal": "Uterus/Gebärmutter (medial) (bei Frauen) ",
+        "merkmalbeschreibung": " ",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. hormonelle Dysbalance",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "gehirn",
+        "merkmal": "Gehirn",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Num",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "7",
+        "showAlter": false,
+        "showSkala": true,
+        "alter": "",
+        "skala": "7",
+        "aktiv": true,
+        "infotextPatient": "mögliche Ursache:\n1. Hinrstoffwechselschwäche",
+        "infoTherapeut": "0"
+      }
+    ]
+  },
+  {
+    "name": "Ernährung",
+    "items": [
+      {
+        "id": "fruehstueck_essen",
+        "merkmal": "Frühstück Essen",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "kein Frühstück",
+          "kohlenhydratlastig (Brot, Haferflocken)",
+          "eiweißlastig (Eier, Joghurt, Quark, Käse)",
+          "fettlastig (Avocado, fettreiche Milchprodukte, Nüsse)",
+          "ausgewogen (K, E, F)"
+        ],
+        "antwort": "fettlastig (Avocado, fettreiche Milchprodukte, Nüsse)",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Wie Ernähren Sie sich",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "vormittags_zwischenmahlzeiten",
+        "merkmal": "Vormittags Zwischenmahlzeiten?",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          "keine Zwischenmahlzeiten",
+          "ja, Obst und Gemüse",
+          "ja, Süßigkeiten",
+          "ja, glutenhaltig (Brezel, Sandwich)"
+        ],
+        "antwort": "ja, Obst und Gemüse",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Wie lange vegetarisch/vegan",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "mittagessen",
+        "merkmal": "Mittagessen",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          ".."
+        ],
+        "antwort": "kohlenhydratlastig (Nudeln, Pommes)",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Was wird sublementiert bez veg.",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "nachmittags_zwischenmahlzeiten",
+        "merkmal": "Nachmittags Zwischenmahlzeiten?",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          ".."
+        ],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Was wird sublementiert allgemein",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "abendessen",
+        "merkmal": "Abendessen",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          ".."
+        ],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Haushaltszuckerfrei",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "abends_zwischenmahlzeiten",
+        "merkmal": "Abends Zwischenmahlzeiten?",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Select",
+        "antwortmoeglichkeiten": [
+          ".."
+        ],
+        "antwort": "0",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": "",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Davon esse ich nie ",
+        "infoTherapeut": "0"
+      }
+    ]
+  },
+  {
+    "name": "Repertorisation",
+    "items": [
+      {
+        "id": "kaiserschnittkind",
+        "merkmal": "Kaiserschnittkind",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "gestillt",
+        "merkmal": "Gestillt?",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "1",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Verdacht auf schwache Darmflora, geringe physiologische Darmbakterien, schwaches Immunsysten, (Info für Patient, Punkt bei Gesundheitssystem) \nGrund: Muttermilch baut physiologische Darmflora auf. Vaginalschleimhaut ist Schluckimpfung der physiologischen Darmbakterien \n[medizinisch Annerkant, 70% der Hyperaktiven Kinder sind Kaiserschnitt Geburten und nicht gestillt]\nWarum stillen wichtig: stärkt Immunsystem und fördert eine gute Verdauung",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_10_lebensjahr_mandelentzuendung",
+        "merkmal": "bis 10 Lebensjahr: Mandelentzündung",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Eine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.\n\nMandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems",
+        "infoTherapeut": "wenn Alter, Darm anzeigen"
+      },
+      {
+        "id": "bis_10_lebensjahr_mandelentfernung_",
+        "merkmal": "bis 10 Lebensjahr: Mandelentfernung ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_16_lebensjahr_blinddarmentfernung",
+        "merkmal": "bis 16 Lebensjahr: Blinddarmentfernung",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "16",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "\nEine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.\n\nMandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch Entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_10_lebensjahr_neurodermitis_",
+        "merkmal": "bis 10 Lebensjahr Neurodermitis ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Hinweis auf eine entzündete Darmschleimhaut",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_10_lebensjahr_antibiotika_mehr_als_4_mal_",
+        "merkmal": "bis 10 Lebensjahr: Antibiotika mehr als 4 mal ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "Deutet auf eine starke Reduzierung der physiologischen Darmflora hin, was zur gesteigerten Infektanfälligkeit und Allergiebereitschaft führen kann.",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_10_lebensjahr_mutter_geliebt_gesehen_und_geachtet_1=gut_10=schlecht_",
+        "merkmal": "bis 10 Lebensjahr MUTTER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "\nRF: Durch Ihre Kinderjahre bis zum 10LJ wurde Ihre innere Überzeugung: geliebt, gesehen und geachtet durch ein Sabotageprogramm ersetzt. Sabotageprogramme können Unterbewusst Ihren Weg zur Gesundheit blockieren.",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "bis_10_lebensjahr_vater_geliebt_gesehen_und_geachtet_1=gut_10=schlecht_",
+        "merkmal": "bis 10 Lebensjahr VATER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "anzahl_geschwister",
+        "merkmal": "Anzahl Geschwister",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "keine",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5+"
+        ],
+        "antwort": "keine Geschwister",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": " ",
+        "skala": "keine Geschwister",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": " "
+      },
+      {
+        "id": "kontakt_zu_geschwistern_1=gut_10=schlecht_",
+        "merkmal": "Kontakt zu Geschwistern (1=gut, 10=schlecht) ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "anzahl_kinder\n",
+        "merkmal": "Anzahl Kinder\n",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "keine",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5+"
+        ],
+        "antwort": "keine Kinder",
+        "showAlter": false,
+        "showSkala": false,
+        "alter": " ",
+        "skala": "keine Kinder",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": " "
+      },
+      {
+        "id": "kontakt_zu_kindern_1=gut_10=schlecht_",
+        "merkmal": "Kontakt zu Kindern (1=gut, 10=schlecht) ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "antwort": "8",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "8",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "ist-situation_des_patienten_im_a1_nicht_abgefragt",
+        "merkmal": "Ist-Situation des Patienten (im A1 nicht abgefragt)",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "carcinom",
+        "merkmal": "Carcinom",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Carcinom",
+          "kein Befund"
+        ],
+        "antwort": "Ja, Carcinom",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "10",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "colitis_ulcerosa",
+        "merkmal": "Colitis Ulcerosa",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "divertikulitis",
+        "merkmal": "Divertikulitis",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "morbus_crohn",
+        "merkmal": "Morbus Crohn",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "Ja, Morbus Crohn",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "11",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "diabetes",
+        "merkmal": "Diabetes",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "autoimmune_erkrankung",
+        "merkmal": "Autoimmune Erkrankung",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "chemotherapie",
+        "merkmal": "Chemotherapie",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "Ja, Chemotherapie",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "12",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_1_freies_textfeld",
+        "merkmal": "Krankheit 1 [freies Textfeld]",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "13",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_2_freies_textfeld",
+        "merkmal": "Krankheit 2 [freies Textfeld]",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_3_freies_textfeld",
+        "merkmal": "Krankheit 3 [freies Textfeld]",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_platzhalter",
+        "merkmal": "Krankheit Platzhalter",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_platzhalter",
+        "merkmal": "Krankheit Platzhalter",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "krankheit_platzhalter",
+        "merkmal": "Krankheit Platzhalter",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "wird_blutverduenner_eingenommen",
+        "merkmal": "Wird Blutverdünner eingenommen?",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "Ja, Morbus Crohn",
+          "kein Befund"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "medikamente_freies_textfeld",
+        "merkmal": "Medikamente [freies Textfeld]",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "ja",
+          "nein"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "gesundheitszustand_",
+        "merkmal": "Gesundheitszustand ",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "…",
+          "…"
+        ],
+        "antwort": "2️⃣ klassischer Patient – Symptome beeinträchtigen den Alltag spürbar",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "finanzielle_situation",
+        "merkmal": "Finanzielle Situation",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "…",
+          "…"
+        ],
+        "antwort": "1️⃣ Light – Nur das Nötigste, finanziell sehr angespannt",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "verfuegbarkeit_-_zeit_und_ort",
+        "merkmal": "Verfügbarkeit - Zeit und Ort",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "…",
+          "…"
+        ],
+        "antwort": "3️⃣ Basis G – Kann nur 14 tägig kommen - 4x",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "schwanger",
+        "merkmal": "Schwanger",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "…",
+          "…"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      },
+      {
+        "id": "sonstiges_freies_textfeld",
+        "merkmal": "Sonstiges [freies Textfeld]",
+        "merkmalbeschreibung": "",
+        "antworttyp": "Text",
+        "antwortmoeglichkeiten": [
+          "…",
+          "…"
+        ],
+        "antwort": "0",
+        "showAlter": true,
+        "showSkala": false,
+        "alter": "0",
+        "skala": "",
+        "aktiv": true,
+        "infotextPatient": "0",
+        "infoTherapeut": "0"
+      }
+    ]
+  }
+]

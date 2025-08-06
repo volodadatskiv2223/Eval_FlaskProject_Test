@@ -1,0 +1,248 @@
+Bereich,Merkmal,Merkmalbeschreibung,FieldType,ContentType,Age,AgeTag,Antwort,Antwortmöglichkeiten,aktiv,Infotext Patient,Info Therapeut,04_A2_Referenz
+START Anamnesegespräch A2,"Kurze Vorstellung des Ablaufs
+",,checklist,,,nein,0,,aktiv,,,H6
+START Anamnesegespräch A2,Therapeut stellt in 10 Minuten unsere Schwerpunkte vor: Wie arbeiten wir?,,checklist,,,nein,0,,aktiv,,,H7
+START Anamnesegespräch A2,Angabe Versicherungsstatus prüfen,,select,,,nein,private Zusatzversicherung,private Zusatzversicherung; private Vollverzicherung; keine Angabe,aktiv,,,H8
+START Anamnesegespräch A2,"Möchte Laborrechnungen über
+",,select,,,nein,"Ja, ich kann es einreichen. Rechnung bitte direkt vom Labor",…,aktiv,,,H9
+START Anamnesegespräch A2,Wie sind Sie auf INVITA aufmerksam geworden,,freefield,text,,nein,persönliche Empfehlung,…,aktiv,,,H10
+START Anamnesegespräch A2,Wer hat uns Empfohlen,,freefield,text,,nein,Physio Complete,Fehler bei Auswertung,aktiv,,,H11
+START Anamnesegespräch A2,Aktuelle Berufsbezeichung : ,,freefield,text,,nein,Montage Mitarbeiterin,Fehler bei Auswertung,aktiv,,,H12
+Hauptbeschwerde 1,Beschreibung,,freefield,text,,nein,HB1:Kopfschmerzen (9) , ,aktiv,,,H14
+Hauptbeschwerde 1,Beschwerdeskala,,rating,,,nein,7,0;1;2;3;4;5;6;7;8;9;10,aktiv,,,
+Hauptbeschwerde 1,Hauptziele 1,,freefield,text,,nein,endlich keine Migräne mehrdfg,,aktiv,,,H17
+Hauptbeschwerde 2,Beschreibung,,freefield,text,,nein,HB2:Muskelschmerzen (7),,aktiv,,,H15
+Hauptbeschwerde 2,Beschwerdeskala,,rating,,,nein,7,0;1;2;3;4;5;6;7;8;9;10,aktiv,,,
+Hauptbeschwerde 2,Hauptziele 2,,freefield,text,,nein,0,,aktiv,,,H18
+Hauptbeschwerde 3,Beschreibung,,freefield,text,,nein,HB3:Muskelschmerzen (8),,aktiv,,,H16
+Hauptbeschwerde 3,Beschwerdeskala,,rating,,,nein,8,0;1;2;3;4;5;6;7;8;9;10,aktiv,,,
+Hauptbeschwerde 3,Hauptziele 3,,freefield,text,,nein,0,,aktiv,,,H19
+Körperliche Untersuchung,Körpergröße in cm, ,freefield,num,,nein,167,,aktiv,0,0,H21
+Körperliche Untersuchung,Gewicht in kg  in Schlüpfer und  BH, ,freefield,num,,nein,67,,aktiv,0,0,H22
+Körperliche Untersuchung,Bauchumfang [cm], ,freefield,num,,nein,0,,aktiv,0,0,H23
+Körperliche Untersuchung,Hüftumfang [cm], ,freefield,num,,nein,0,,aktiv,Definition: Hüftumfang optimal 10cm größer wie Bauchumfang 10cm kleiner wie Hüftumfang,0,H24
+Körperliche Untersuchung,Oberschenkelumfang [cm], ,freefield,num,,nein,0,,aktiv, ,0,H25
+Körperliche Untersuchung,"BMI berechnen (formel raussuchen)
+Gewicht geteilt durch Körpergröße hoch 2
+", ,,,,nein,24.02380867,,inaktiv,0,0,H26
+Körperliche Untersuchung,"Ergebniss: B+H
+Ergebniss aus B-H: ausgeben im Symtomblatt
+--> größer -10 = Abweichung der Norm
+", ,,,,nein,0,,inaktiv,"Definition: Wenn Bauchumfang 10cm kleiner wie Hüftumfang, 
+Wenn Bauchfettansammlung hoch dann folgende Risiken: Herzkreislauf Belastung, erhöhte Cholesterinwerte, adipositas, metabolisches Syndrom entwickelt sich und chronische Entzündungen --> interleukin 6 steigt an, Diabetes Melitus Typ 2.",0,H27
+Körperliche Untersuchung,"Blutabnahme immer im Liegen, nüchtern 
+", ,checklist,,,nein,nur Info,,aktiv,"Nach Einstich sofort Stauschlauch öffnen.
+Sonst Manipulation der Erythrozyten!
+Abweichungen vermerken: 
+z.B doch Frühstück
+5 Tage zuvor keine Nahrungsergänzung;
+kein Öl pur, keine Darmbakterien, 
+ärztlich verordnete Medikamnete ja",0,H28
+Körperliche Untersuchung,Puls Messung, ,freefield,num,,nein,0,,aktiv,0,0,H29
+Körperliche Untersuchung,Blutdruck RR:, ,freefield,text,,nein,0,,aktiv,"Hypertonie ab 140 : 100
+ Patient muss zur RR-Kontrolle Zuhause aufgefordert werden.",0,H30
+Haare & Kopf,Dünne oder trockene Haare?, ,select,,,nein,dünn,dünn; trocken; ohne Befund,aktiv,"mögliche Ursachen:  
+1. Schilddrüsenunterfunktion 
+2. B-Vitaminmangel 
+3. Biotinmangel.","Zusatz-Laborwert:
+1. Biotin [Blut-Synlab]
+Standard-Laborwert
+2. B6, B12, Folsäure: [Blut-Synlab]",H32
+Haare & Kopf,Haarausfall, ,select,,,nein,1,ja; nein; ohne Befund,aktiv,"mögliche Ursachen:
+1. Schilddrüsenunterfunktion,
+2. B-Vitaminmangel
+3. Biotinmangel.
+4. Schwermettalle, Giftstoffe blockieren die Mineralstoffversorgung der Haarwurzel 
+5. Schock, Trauma","Zusatz-Laborwert:
+1. Biotin [Blut, Synlab]
+2. Schwermetalltest/ Haarmineralanalyse [Microtrace]
+Standard-Laborwert
+1. B6, B12 Folsäure: [Blut-Synlab]
+",H33
+Haare & Kopf,Juckende Kopfhaut, ,select,,,nein,0,ohne Befund; tgl einmal; tgl mehrmals; tgl mehrmals seit mehr als 3 Monaten,aktiv,"mögliche Ursachen:
+1. Histaminintoleranz
+2. Hormondysbalance
+3. Nebenwirkung Medikamente ","Zusatz-Laborwert:
+1. IgG Lebensmitteltest: Lebensmittelallergien testen [Pro-Immun]
+Standard-Laborwert
+1. Histamin [Blut-Synlab]
+2. Diaminoxidase [Blut-Synlab]
+",H34
+Iris,Tophi, ,select,,,nein,1-2 Tophis,ohne Befund; 1-2 Tophis; 2-3 Tophis; mehr als 3,aktiv,"mögliche Ursache:
+1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen","mögliche Ursache:
+1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen",H36
+Iris,Krampfringe, ,select,,,nein,1 Ring,ohne Befund; 1 Ring; 2 Ringe; mehr als 2 Ringe,aktiv,"mögliche Ursache:n:
+1. Unterversorgung der jeweils zugeordneten Organe, siehe Lehrtafel Irisdiagnostik",Organzugehörigkeit analysieren und im Symptomblatt eintragen,H37
+Iris,Schleier trüb direkt über Iris, ,select,,,nein,leicht trüb,ohne Befund; leicht trüb; stark trüb; sehr stark eingetrübt,aktiv,"mögliche Ursachen: 
+1. Degeneration stärker als Regeneration
+2. verdacht Organschwäche länger als 3 Jahre ",stark ausgeprägte Degeneration,H38
+Iris,Skleren gelblich, ,select,,,nein,gelbliche Stellen,ohne Befund; gelbliche Stellen; flächig gelblich; flächig stark gelb,aktiv,"mögliche Ursachen:
+1. Leberentgiftungsschwäche
+2. Bilirubin wird nicht ausreichend abgebaut
+","Standard-Laborwerte:
+1. ALT, AST, GGT, LDH 5, Bilirubin gesamt, alkalische Phosphatase  [Synlab-Blut]",H39
+Iris,schwarze Toxine, ,select,,,nein,2 Toxine,ohne Befund; 1 Toxin; 2 Toxine; mehr als 2 Toxine,aktiv,"mögliche Ursache:
+1. hochtoxische Entoxine in den kleinen Blutkapillaren","Zusatz-Laborwerte:
+1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen
+Standard-Laborwerte:
+2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen
+Diagrammpunkte:
+1. pathologische Darmbakterien --> toxische Darmgase --> Toxinbelastung der Leber",H40
+Iris,muche volant,,select,,,nein,ja,ja; ohne Befund,aktiv,"mögliche Ursache: 
+1. Hinweis auf Parasiten im Körper","Zusatz-Laborwerte:
+1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen
+Standard-Laborwerte:
+2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen
+",H41
+Zunge,Zahneindrücke  am seitlichen Zungenrand,Zahneindrücke am seitlichen Zungenrand – Hinweis auf Milz-Qi-Schwäche (TCM) oder muskuläre Hypotonie der Zunge; häufig bei Stress oder chronischer Erschöpfung.,select,,,nein,zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. Leberbelastung
+2. Leberentgiftungsschwäche
+3. Blutwerte GGT, AST, ALT außerhalb der Norm","Standard-Laborwerte:
+1. GGT, AST, ALT [Synlab-Blut]",H43
+Zunge,weißer Belag,"Weißer Belag – Zeichen für Feuchtigkeit, Schleim oder beginnende Infekte (v. a. bei TCM); kann auch auf schlechte Mundhygiene oder Pilzbefall hindeuten.",select,,,nein,zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. degenerierte Darmflora
+2. Stoffwechselschwäche","Standard-Laborwerte:
+1. Stuhldiagnostik Pflicht ",H44
+Zunge,rote Lackzunge,"Rote Lackzunge – Glatte, glänzende Zunge ohne Papillen, typisch bei Vitamin-B12- oder Eisenmangelanämie; auch bei chronischer Gastritis oder Tumorleiden möglich.",select,,,nein,zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. B-Vitaminmangel
+2. Anämie (Blutarmut)","Zusatz-Laborwerte:
+1. Vitamin-B Profil [Blut, Synlab außerhalb Standard]
+Wichtige Info:
+2. Atrophie der Zungenkappilaren --> Parästhesien, Zungenbrennen
+3. Leberzirrhose",H45
+Zunge,Zungen Diagnostik: vergrößerte Zunge,"Vergrößerte Zunge (Makroglossie) – Kann bei Hypothyreose, Amyloidose oder Down-Syndrom auftreten; oft mit Sprech- und Schluckproblemen verbunden.",select,,,nein,stark zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. Schilddrüsenunterfunktion","Zusatz-Laborwerte: 
+1. Schilddrüsenpofil [Synlab-Blut]
+Handout:
+2. Handout Zyklus-Temperaturkurve",H46
+Zunge,Zungen Diagnostik: zyanotisch,"Zyanotische Zunge – Blau-violette Färbung, meist Zeichen einer zentralen oder peripheren Zyanose; dringend kardiopulmonal abklärungsbedürftig.",select,,,nein,stark zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. Sauerstoffmangel im gesamten Soffwechsel
+2. Durchblutungsschwäche
+3. ausgeprägter Toxinstau ","Zusatz-Laborwerte: 
+1. Lactat/Pyruvat-Ratio [Synlab-Blut]
+2. M2PK [Synlab-Blut]",H47
+Zunge,Zunge: autoimmun Lichen (Glanzlack),"Lichen planus mit Glanzlack-Erscheinung – Autoimmunentzündliche Veränderung, typischerweise netzartige weiße Streifen (Wickham-Streifen), atrophische Form mit glatten, glänzenden Flächen; Risiko für maligne Transformation besteht.",select,,,nein,stark zu sehen,ohne Befund; zu sehen; stark zu sehen; sehr stark zu sehen,aktiv,"mögliche Ursachen:
+1. Vitamin B12 Mangel 
+2. Darmschleimhautentzündung","mögliche Ursachen:
+1. Autoimmunerkrankung
+2. Leaky-Gut ",H48
+Anlitz,Antlitz Gesicht: fahl,,select,,,nein,hellbraun,ohne Befund; hellbraun; braun; grau,aktiv,,,H50
+Anlitz,Antlitz Gesicht: rot,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H51
+Anlitz,Antlitz Gesicht: bleich-weiß,,select,,,nein,bleich ,ohne Befund; bleich ; stark bleich ; weiß,aktiv,,,H52
+Anlitz,Hauttorgor: faltig,,select,,,nein,etwas,ohne Befund; etwas; stark faltig ; sehr stark faltig,aktiv,,,H53
+Anlitz,Hauttorgor: ausgetrocknet,,select,,,nein,stark,ohne Befund; etwas ; stark; sehr stark,aktiv,,,H54
+Anlitz,Hauttorgor: fettig,,select,,,nein,etwas ,ohne Befund; etwas ; stark; sehr stark,aktiv,,,H55
+Anlitz,Hauttorgor: Pickel,,select,,,nein,stark,ohne Befund; etwas ; stark; sehr stark,aktiv,,,H56
+Oberlippe & Unterlippe,Oberlippe (Dünndarm): blass,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H58
+Oberlippe & Unterlippe,Oberlippe (Dünndarm): Querlinien,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H59
+Oberlippe & Unterlippe,Oberlippe (Dünndarm): zyanotisch,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H60
+Oberlippe & Unterlippe,Unterlippe Dickdarm: blass,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H61
+Oberlippe & Unterlippe,Unterlippe Dickdarm: Querlinien,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H62
+Oberlippe & Unterlippe,Unterlippe Dickdarm: zyanotisch,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H63
+Abdomen,Abdomen Palpation: weich,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H65
+Abdomen,Abdomen Palpation: hart,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H66
+Abdomen,Abdomen Palpation: schmerzhaft,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H67
+Abdomen,Abdomen Palpation: verbacken,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H68
+Abdomen,Abdomen Perkussion: Luftschall,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H69
+Abdomen,Abdomen Perkussion: dumpfer Schall,,select,,,nein,ja,ja; ohne Befund,aktiv,,,H70
+FRZ,Leber, ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. Entgiftungsschwäche Leber","Standard-Laborwerte:
+1. ALT, AST, GGT, LDH 5 Isoenzyme, B6 [Synlab-Blut]",H72
+FRZ,Gallengang, ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. Gallensteine
+2. Gallenabflussbehinderung ","Standard-Laborwerte:
+1. alk. Phosphatase [Synlab-Blut]
+2. Gallensäuren, Fett [Enterosan-Stuhl]",H73
+FRZ,Darm, ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. Darmentzündung
+2. silent immflamation","Standard-Laborwerte:
+1. Zonulin, Alpha 1, sekr. IgA, ß-Defensin, Darmflora [Enterosan-Stuhl]",H74
+FRZ,Nebennierenrinde NNR, ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. Erschöpfungssyndrom der Stresshormone",0,H75
+FRZ,Eierstöcke / Ovarien (lateral) (bei Frauen), ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. hormonelle Dysbalance",0,H76
+FRZ,Uterus/Gebärmutter (medial) (bei Frauen) , ,select,,,nein,8,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. hormonelle Dysbalance",0,H77
+FRZ,Gehirn,,select,,,nein,7,ohne Befund; 7; 8; >8,aktiv,"mögliche Ursache:
+1. Hinrstoffwechselschwäche",0,H78
+Ernährung,Frühstück Essen,,select,,,nein,"fettlastig (Avocado, fettreiche Milchprodukte, Nüsse)","kein Frühstück; kohlenhydratlastig (Brot, Haferflocken); eiweißlastig (Eier, Joghurt, Quark, Käse); fettlastig (Avocado, fettreiche Milchprodukte, Nüsse); ausgewogen (K, E, F)",aktiv,Wie Ernähren Sie sich,0,E84
+Ernährung,Vormittags Zwischenmahlzeiten?,,select,,,nein,"ja, Obst und Gemüse","keine Zwischenmahlzeiten; ja, Obst und Gemüse; ja, Süßigkeiten; ja, glutenhaltig (Brezel, Sandwich)",aktiv,Wie lange vegetarisch/vegan,0,E85
+Ernährung,Mittagessen,,select,,,nein,"kohlenhydratlastig (Nudeln, Pommes)","kein Mittagessen; kohlenhydratlastig (Nudeln, Pommes); eiweißlastig (Hühnchen, Fisch, Hüttenkäse); fettlastig (Avocado, Lachs, Sahnesoße); ausgewogen (K, E, F)",aktiv,Was wird sublementiert bez veg.,0,E86
+Ernährung,Nachmittags Zwischenmahlzeiten?,,select,,,nein,0,"keine Zwischenmahlzeiten; ja, Obst und Gemüse; ja, Süßigkeiten; ja, glutenhaltig (Brezel, Sandwich)",aktiv,Was wird sublementiert allgemein,0,E87
+Ernährung,Abendessen,,select,,,nein,0,"kein Mittagessen; kohlenhydratlastig (Brot, Haferflocken); eiweißlastig (Eier, Joghurt, Quark, Käse); fettlastig (Avocado, Omelett mit Kase, Speck); ausgewogen (K, E, F)",aktiv,Haushaltszuckerfrei,0,E88
+Ernährung,Abends Zwischenmahlzeiten?,,select,,,nein,0,"keine Zwischenmahlzeiten; ja, Obst und Gemüse; ja, Süßigkeiten; ja, glutenhaltig (Brezel, Sandwich)",aktiv,Davon esse ich nie ,0,E89
+Repertorisation,Kaiserschnittkind,,select,,0,ja,0,Ja; Nein,aktiv,0,0,H93
+Repertorisation,Gestillt?,,select,,1,ja,0,Ja; Nein,aktiv,"Verdacht auf schwache Darmflora, geringe physiologische Darmbakterien, schwaches Immunsysten, (Info für Patient, Punkt bei Gesundheitssystem) 
+Grund: Muttermilch baut physiologische Darmflora auf. Vaginalschleimhaut ist Schluckimpfung der physiologischen Darmbakterien 
+[medizinisch Annerkant, 70% der Hyperaktiven Kinder sind Kaiserschnitt Geburten und nicht gestillt]
+Warum stillen wichtig: stärkt Immunsystem und fördert eine gute Verdauung",0,H94
+Repertorisation,bis 10 Lebensjahr: Mandelentzündung,,select,,10,ja,Ja,Ja; Nein,aktiv,"Eine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.
+
+Mandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems","wenn Alter, Darm anzeigen",H95
+Repertorisation,bis 10 Lebensjahr: Mandelentfernung ,,select,,10,ja,Ja,Ja; Nein,aktiv,0,0,H96
+Repertorisation,bis 16 Lebensjahr: Blinddarmentfernung,,select,,16,ja,Ja,Ja; Nein,aktiv,"
+Eine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.
+
+Mandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch Entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems",0,H97
+Repertorisation,bis 10 Lebensjahr Neurodermitis ,,select,,10,ja,Ja,Ja; Nein,aktiv,Hinweis auf eine entzündete Darmschleimhaut,0,H98
+Repertorisation,bis 10 Lebensjahr: Antibiotika mehr als 4 mal ,,select,,10,ja,Ja,Ja; Nein,aktiv,"Deutet auf eine starke Reduzierung der physiologischen Darmflora hin, was zur gesteigerten Infektanfälligkeit und Allergiebereitschaft führen kann.",0,H99
+Repertorisation,"bis 10 Lebensjahr MUTTER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ",,rating,,10,ja,8,0;1;2;3;4;5;6;7;8;9;10,aktiv,"
+RF: Durch Ihre Kinderjahre bis zum 10LJ wurde Ihre innere Überzeugung: geliebt, gesehen und geachtet durch ein Sabotageprogramm ersetzt. Sabotageprogramme können Unterbewusst Ihren Weg zur Gesundheit blockieren.",0,H100
+Repertorisation,"bis 10 Lebensjahr VATER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ",,rating,,10,ja,8,0;1;2;3;4;5;6;7;8;9;10,aktiv,0,0,H101
+Repertorisation,Anzahl Geschwister,,select,, ,nein,keine Geschwister,0;1;2;3;4+;keine Geschwister,aktiv,0, ,H102
+Repertorisation,"Kontakt zu Geschwistern (1=gut, 10=schlecht) ",,rating,,10,ja,8,0;1;2;3;4;5;6;7;8;9;10,aktiv,0,0,H103
+Repertorisation,"Anzahl Kinder
+",,select,, ,nein,keine Kinder,0;1;2;3;4+; keine Kinder,aktiv,0, ,H104
+Repertorisation,"Kontakt zu Kindern (1=gut, 10=schlecht) ",,rating,,10,ja,8,0;1;2;3;4;5;6;7;8;9;10,aktiv,0,0,H105
+Repertorisation,Carcinom,,select,,10,ja,"Ja, Carcinom","Nein, kein Carcinom; Ja, Carcinom",aktiv,0,0,H107
+Repertorisation,Colitis Ulcerosa,,select,,0,ja,0,"Nein, kein Colitis; Ja, Colitis Ulcerosa",aktiv,0,0,H108
+Repertorisation,Divertikulitis,,select,,0,ja,0,"Nein, Divertikulitis; Ja, Divertikulitis",aktiv,0,0,H109
+Repertorisation,Morbus Crohn,,select,,11,ja,"Ja, Morbus Crohn","Nein, kein Morbus Crohn; Ja, Morbus Crohn",aktiv,0,0,H110
+Repertorisation,Diabetes,,select,,0,ja,0,"Nein, kein Diabetes; Ja, Diabetes",aktiv,0,0,H111
+Repertorisation,Autoimmune Erkrankung,,select,,0,ja,0,"Nein, keine Autoimmune Erkrankung; Ja Autoimmune Erkrankung",aktiv,0,0,H112
+Repertorisation,Chemotherapie,,select,,12,ja,"Ja, Chemotherapie","Nein, keine Chemo; Ja, Chemotherapie",aktiv,0,0,H113
+Repertorisation,Krankheit 1 [freies Textfeld],,freefield,text,13,ja,0,,aktiv,0,0,H114
+Repertorisation,Krankheit 2 [freies Textfeld],,freefield,text,0,ja,0,,aktiv,0,0,H115
+Repertorisation,Krankheit 3 [freies Textfeld],,freefield,text,0,ja,0,,aktiv,0,0,H116
+Repertorisation,Krankheit Platzhalter,,freefield,text,0,ja,0,,aktiv,0,0,H117
+Repertorisation,Krankheit Platzhalter,,freefield,text,0,ja,0,,aktiv,0,0,H118
+Repertorisation,Krankheit Platzhalter,,freefield,text,0,ja,0,,aktiv,0,0,H119
+Repertorisation,Wird Blutverdünner eingenommen?,,select,,0,ja,0,Nimmt Blutverdünner; Nein kein Blutverdünner,aktiv,0,0,H120
+Repertorisation,Medikamente [freies Textfeld],,freefield,text,0,ja,0,,aktiv,0,0,H121
+Repertorisation,Gesundheitszustand ,,select,,0,ja,2 - klassischer Patient - Symptome beeinträchtigen den Alltag spürbar,"1️⃣ Prävention - Wenig Beschwerden, Gesundheitsvorsorge; 2️⃣ klassischer Patient – Symptome beeinträchtigen den Alltag spürbar; 3️⃣ Akut kritisch – Starke Beschwerden, dringender Handlungsbedarf",aktiv,0,0,H122
+Repertorisation,Finanzielle Situation,,select,,0,ja,"1 - Light - nur das Nötigste, finanziell sehr angespannt",a;b;c,aktiv,0,0,H123
+Repertorisation,Verfügbarkeit - Zeit und Ort,,select,,0,ja,3. Basis G - kann nur 14 tägig kommen - 4x,a;b;c,aktiv,0,0,H124
+Repertorisation,Schwanger,,select,,0,ja,0,Ja; Nein,aktiv,0,0,H125
+Repertorisation,Sonstiges [freies Textfeld],,freefield,text,0,ja,0,,aktiv,0,0,H126
+Repertorisation,Platzhalter +1,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +2,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +3,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +4,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +5,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +6,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +7,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +8,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +9,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +10,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +11,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +12,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +13,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +14,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +15,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +16,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +17,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +18,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +19,,freefield,text,0,ja,,,inaktiv,,,
+Repertorisation,Platzhalter +20,,freefield,text,0,ja,,,inaktiv,,,
+Beauftragte DIAGNOSTIK,Blut - groß / Blut - Mini,,select,,,nein,Blut groß,Blut groß; Blut mini; nein,aktiv,,,H148
+Beauftragte DIAGNOSTIK,Stuhl Standard / Stuhl Mini ,,select,,,nein,Stuhl Standard,Stuhl Standard; Stuhl Mini; nein,aktiv,,,H149
+Beauftragte DIAGNOSTIK,Hormone ,,select,,,nein,Hormone,Hormone; nein,aktiv,,,H150
+Beauftragte DIAGNOSTIK,Fettsäureprofil,,select,,,nein,Fettsäureprofil,Fettsäureprofil; nein,aktiv,,,H151
+Beauftragte DIAGNOSTIK,Haarmineralanalyse ,,select,,,nein,Haarmineralanalyse ,Haarmineralanalyse ; nein,aktiv,,,H152
+Beauftragte DIAGNOSTIK,HPU,,select,,,nein,HPU,HPU; nein,aktiv,,,H153
+Beauftragte DIAGNOSTIK,Provokationstest Schwermetalle Urin,,select,,,nein,Provokationstest Schwermetalle Urin,Provokationstest Schwermetalle Urin; nein,aktiv,,,H154
+Beauftragte DIAGNOSTIK, Platzhalter,,freefield,text,,nein,0,,aktiv,,,H155
+Beauftragte DIAGNOSTIK, Platzhalter,,freefield,text,,nein,0,,aktiv,,,H156
+Beauftragte DIAGNOSTIK, Platzhalter,,freefield,text,,nein,0,,aktiv,,,H157
+Beauftragte DIAGNOSTIK, Platzhalter,,freefield,text,,nein,0,,aktiv,,,H158
+Beauftragte DIAGNOSTIK, Platzhalter,,freefield,text,,nein,0,,aktiv,,,H159

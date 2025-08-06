@@ -1,0 +1,182 @@
+﻿Bereich;Merkmal;Merkmalbeschreibung;Skala;SkalaTag;Alter;AlterTag;Antwort;Antwortmöglichkeiten;Antworttyp;aktiv;Infotext Patient;Info Therapeut
+Körperliche Untersuchung;Körpergröße in cm; ;;nein;;nein;167;;Num;aktiv;0;0
+Körperliche Untersuchung;Gewicht in kg  in Schlüpfer und  BH; ;;nein;;nein;67;;Num;aktiv;0;0
+Körperliche Untersuchung;Bauchumfang [cm]; ;;nein;;nein;0;;Num;aktiv;0;0
+Körperliche Untersuchung;Hüftumfang [cm]; ;;nein;;nein;0;;Num;aktiv;Definition: Hüftumfang optimal 10cm größer wie Bauchumfang 10cm kleiner wie Hüftumfang;0
+Körperliche Untersuchung;Oberschenkelumfang [cm]; ;;nein;;nein;0;;Num;aktiv; ;0
+Körperliche Untersuchung;"BMI berechnen (formel raussuchen)
+Gewicht geteilt durch Körpergröße hoch 2
+"; ;;nein;;nein;24,02380867;;Num;inaktiv;0;0
+Körperliche Untersuchung;"Ergebniss: B+H
+Ergebniss aus B-H: ausgeben im Symtomblatt
+--> größer -10 = Abweichung der Norm
+"; ;;nein;;nein;0;;Num;inaktiv;"Definition: Wenn Bauchumfang 10cm kleiner wie Hüftumfang, 
+Wenn Bauchfettansammlung hoch dann folgende Risiken: Herzkreislauf Belastung, erhöhte Cholesterinwerte, adipositas, metabolisches Syndrom entwickelt sich und chronische Entzündungen --> interleukin 6 steigt an, Diabetes Melitus Typ 2.";0
+Körperliche Untersuchung;"Blutabnahme immer im Liegen, nüchtern 
+"; ;;nein;;nein;nur Info;;Text;aktiv;"Nach Einstich sofort Stauschlauch öffnen.
+Sonst Manipulation der Erythrozyten!
+Abweichungen vermerken: 
+z.B doch Frühstück
+5 Tage zuvor keine Nahrungsergänzung;
+kein Öl pur, keine Darmbakterien, 
+ärztlich verordnete Medikamnete ja";0
+Körperliche Untersuchung;Puls Messung; ;;nein;;nein;0;;;inaktiv;0;0
+Körperliche Untersuchung;Blutdruck RR:; ;;nein;;nein;0;;;aktiv;"Hypertonie ab 140 : 100
+ Patient muss zur RR-Kontrolle Zuhause aufgefordert werden.";0
+;; ;;;;;;;;;;0
+Haare;Dünne oder trockene Haare?; ;;nein;;nein;dünn;"dünn;trocken;ohne Befund";Select;aktiv;"mögliche Ursachen:  
+1. Schilddrüsenunterfunktion 
+2. B-Vitaminmangel 
+3. Biotinmangel.";"Zusatz-Laborwert:
+1. Biotin [Blut-Synlab]
+Standard-Laborwert
+2. B6, B12, Folsäure: [Blut-Synlab]"
+Haare;Haarausfall; ;;nein;;nein;1;"ja, Haarausfall;ohne Befund";Select;aktiv;"mögliche Ursachen:
+1. Schilddrüsenunterfunktion,
+2. B-Vitaminmangel
+3. Biotinmangel.
+4. Schwermettalle, Giftstoffe blockieren die Mineralstoffversorgung der Haarwurzel 
+5. Schock, Trauma";"Zusatz-Laborwert:
+1. Biotin [Blut, Synlab]
+2. Schwermetalltest/ Haarmineralanalyse [Microtrace]
+Standard-Laborwert
+1. B6, B12 Folsäure: [Blut-Synlab]
+"
+Haare;Juckende Kopfhaut; ;;nein;;nein;0;"ja, juckend;ohne Befund";Select;aktiv;"mögliche Ursachen:
+1. Histaminintoleranz
+2. Hormondysbalance
+3. Nebenwirkung Medikamente ";"Zusatz-Laborwert:
+1. IgG Lebensmitteltest: Lebensmittelallergien testen [Pro-Immun]
+Standard-Laborwert
+1. Histamin [Blut-Synlab]
+2. Diaminoxidase [Blut-Synlab]
+"
+;; ;;;;;;;;;;0
+Iris;Tophi; ;;nein;;nein;1-2 Tophis;"ohne Befund;1-2 Tophis;2-3 Tophis;mehr als 3";Select;aktiv;"mögliche Ursache:
+1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen";"mögliche Ursache:
+1. Stoffwechselabbauprodukte verweilen zu lange im Blut und Lymphsystem, dadurch kommt es zu Stoffwechselablagerungen"
+Iris;Krampfringe; ;;nein;;nein;1 Ring;;Select;aktiv;"mögliche Ursache:n:
+1. Unterversorgung der jeweils zugeordneten Organe, siehe Lehrtafel Irisdiagnostik";Organzugehörigkeit analysieren und im Symptomblatt eintragen
+Iris;Schleier trüb direkt über Iris; ;;nein;;nein;leicht trüb;;Select;aktiv;"mögliche Ursachen: 
+1. Degeneration stärker als Regeneration
+2. verdacht Organschwäche länger als 3 Jahre ";stark ausgeprägte Degeneration
+Iris;Skleren gelblich; ;;nein;;nein;gelbliche Stellen;;Select;aktiv;"mögliche Ursachen:
+1. Leberentgiftungsschwäche
+2. Bilirubin wird nicht ausreichend abgebaut
+";"Standard-Laborwerte:
+1. ALT, AST, GGT, LDH 5, Bilirubin gesamt, alkalische Phosphatase  [Synlab-Blut]"
+Iris;schwarze Toxine; ;;nein;;nein;2 Toxine;;Select;aktiv;"mögliche Ursache:
+1. hochtoxische Entoxine in den kleinen Blutkapillaren";"Zusatz-Laborwerte:
+1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen
+Standard-Laborwerte:
+2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen
+Diagrammpunkte:
+1. pathologische Darmbakterien --> toxische Darmgase --> Toxinbelastung der Leber"
+Iris;muche volant; ;;nein;;nein;ja;;Select;aktiv;"mögliche Ursache: 
+1. Hinweis auf Parasiten im Körper";"Zusatz-Laborwerte:
+1. Arminlabs Infektiologie EBV, Enteroviren mit Fragebogen: Co-Infektionen prüfen
+Standard-Laborwerte:
+2 Stuhldiagnostik Pflicht --> pathogende Keime, Fehlbesiedelung Darm prüfen
+"
+;; ;;;;;;;;;;0
+Zunge;Zahneindrücke  am seitlichen Zungenrand; ;;nein;;nein;zu sehen;;;aktiv;"mögliche Ursachen:
+1. Leberbelastung
+2. Leberentgiftungsschwäche
+3. Blutwerte GGT, AST, ALT außerhalb der Norm";"Standard-Laborwerte:
+1. GGT, AST, ALT [Synlab-Blut]"
+Zunge;weißer Belag; ;;nein;;nein;zu sehen;;;aktiv;"mögliche Ursachen:
+1. degenerierte Darmflora
+2. Stoffwechselschwäche";"Standard-Laborwerte:
+1. Stuhldiagnostik Pflicht "
+Zunge;rote Lackzunge; ;;nein;;nein;zu sehen;;;aktiv;"mögliche Ursachen:
+1. B-Vitaminmangel
+2. Anämie (Blutarmut)";"Zusatz-Laborwerte:
+1. Vitamin-B Profil [Blut, Synlab außerhalb Standard]
+Wichtige Info:
+2. Atrophie der Zungenkappilaren --> Parästhesien, Zungenbrennen
+3. Leberzirrhose"
+Zunge;Zungen Diagnostik: vergrößerte Zunge; ;;nein;;nein;stark zu sehen;"ohne Befund;zu sehen;stark zu sehen;sehr stark zu sehen";;aktiv;"mögliche Ursachen:
+1. Schilddrüsenunterfunktion";"Zusatz-Laborwerte: 
+1. Schilddrüsenpofil [Synlab-Blut]
+Handout:
+2. Handout Zyklus-Temperaturkurve"
+Zunge;Zungen Diagnostik: zyanotisch; ;;nein;;nein;stark zu sehen;;;aktiv;"mögliche Ursachen:
+1. Sauerstoffmangel im gesamten Soffwechsel
+2. Durchblutungsschwäche
+3. ausgeprägter Toxinstau ";"Zusatz-Laborwerte: 
+1. Lactat/Pyruvat-Ratio [Synlab-Blut]
+2. M2PK [Synlab-Blut]"
+;; ;;;;;;;;;;
+;; ;;;;;;;;;;
+FRZ;Leber; ;8;ja;;nein;8;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. Entgiftungsschwäche Leber";"Standard-Laborwerte:
+1. ALT, AST, GGT, LDH 5 Isoenzyme, B6 [Synlab-Blut]"
+FRZ;Gallengang; ;8;ja;;nein;8;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. Gallensteine
+2. Gallenabflussbehinderung ";"Standard-Laborwerte:
+1. alk. Phosphatase [Synlab-Blut]
+2. Gallensäuren, Fett [Enterosan-Stuhl]"
+FRZ;Darm; ;7;ja;;nein;7;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. Darmentzündung
+2. silent immflamation";"Standard-Laborwerte:
+1. Zonulin, Alpha 1, sekr. IgA, ß-Defensin, Darmflora [Enterosan-Stuhl]"
+FRZ;Nebennierenrinde NNR; ;8;ja;;nein;8;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. Erschöpfungssyndrom der Stresshormone";0
+FRZ;Eierstöcke / Ovarien (lateral) (bei Frauen); ;8;ja;;nein;8;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. hormonelle Dysbalance";0
+FRZ;Uterus/Gebärmutter (medial) (bei Frauen) ; ;8;ja;;nein;8;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. hormonelle Dysbalance";0
+FRZ;Gehirn;;7;ja;;nein;7;"1;2;3;4;5;6;7;8;9;10";Num;aktiv;"mögliche Ursache:
+1. Hinrstoffwechselschwäche";0
+;;;;;;;;;;;0;
+Ernährung;Frühstück Essen;;;nein;;nein;fettlastig (Avocado, fettreiche Milchprodukte, Nüsse);"kein Frühstück;kohlenhydratlastig (Brot, Haferflocken);eiweißlastig (Eier, Joghurt, Quark, Käse);fettlastig (Avocado, fettreiche Milchprodukte, Nüsse);ausgewogen (K, E, F)";Select;aktiv;Wie Ernähren Sie sich;0
+Ernährung;Vormittags Zwischenmahlzeiten?;;;nein;;nein;ja, Obst und Gemüse;"keine Zwischenmahlzeiten;ja, Obst und Gemüse;ja, Süßigkeiten;ja, glutenhaltig (Brezel, Sandwich)";Select;aktiv;Wie lange vegetarisch/vegan;0
+Ernährung;Mittagessen;;;nein;;nein;kohlenhydratlastig (Nudeln, Pommes);..;Select;aktiv;Was wird sublementiert bez veg.;0
+Ernährung;Nachmittags Zwischenmahlzeiten?;;;nein;;nein;0;..;Select;aktiv;Was wird sublementiert allgemein;0
+Ernährung;Abendessen;;;nein;;nein;0;..;Select;aktiv;Haushaltszuckerfrei;0
+Ernährung;Abends Zwischenmahlzeiten?;;;nein;;nein;0;..;Select;aktiv;Davon esse ich nie ;0
+;;;;;;;;;;;;
+Repertorisation;Kaiserschnittkind;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Gestillt?;;;;1;ja;0;"ja;nein";;;"Verdacht auf schwache Darmflora, geringe physiologische Darmbakterien, schwaches Immunsysten, (Info für Patient, Punkt bei Gesundheitssystem) 
+Grund: Muttermilch baut physiologische Darmflora auf. Vaginalschleimhaut ist Schluckimpfung der physiologischen Darmbakterien 
+[medizinisch Annerkant, 70% der Hyperaktiven Kinder sind Kaiserschnitt Geburten und nicht gestillt]
+Warum stillen wichtig: stärkt Immunsystem und fördert eine gute Verdauung";0
+Repertorisation;bis 10 Lebensjahr: Mandelentzündung;;;;10;ja;Ja;"ja;nein";;;"Eine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.
+
+Mandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems";wenn Alter, Darm anzeigen
+Repertorisation;bis 10 Lebensjahr: Mandelentfernung ;;;;10;ja;Ja;"ja;nein";;;0;0
+Repertorisation;bis 16 Lebensjahr: Blinddarmentfernung;;;;16;ja;Ja;"ja;nein";;;"
+Eine chronische Entzündung der Mandeln, weißt auf eine chronische Darmschleimhautreizung hin.
+
+Mandeln und der Blinddarm sind die kleinen Immungeschwister des Darms. Wurden diese vor dem 10 LJ chronisch Entzündet, zeigt es eine chronische Reizung von z.B Toxinen in jungen Jahren. Dauerüberforderung des Darmsystems";0
+Repertorisation;bis 10 Lebensjahr Neurodermitis ;;;;10;ja;Ja;"ja;nein";;;Hinweis auf eine entzündete Darmschleimhaut;0
+Repertorisation;bis 10 Lebensjahr: Antibiotika mehr als 4 mal ;;;;10;ja;Ja;"ja;nein";;;Deutet auf eine starke Reduzierung der physiologischen Darmflora hin, was zur gesteigerten Infektanfälligkeit und Allergiebereitschaft führen kann.;0
+Repertorisation;bis 10 Lebensjahr MUTTER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ;;8;;10;ja;8;"1;2;3;4;5;6;7;8;9;10";;;"
+RF: Durch Ihre Kinderjahre bis zum 10LJ wurde Ihre innere Überzeugung: geliebt, gesehen und geachtet durch ein Sabotageprogramm ersetzt. Sabotageprogramme können Unterbewusst Ihren Weg zur Gesundheit blockieren.";0
+Repertorisation;bis 10 Lebensjahr VATER: Geliebt, gesehen und geachtet (1=gut, 10=schlecht) ;;8;;10;ja;8;"1;2;3;4;5;6;7;8;9;10";;;0;0
+Repertorisation;Anzahl Geschwister;;keine Geschwister;; ;nein;keine Geschwister;"keine;1;2;3;4;5+";;;0; 
+Repertorisation;Kontakt zu Geschwistern (1=gut, 10=schlecht) ;;8;;10;ja;8;"1;2;3;4;5;6;7;8;9;10";;;0;0
+Repertorisation;"Anzahl Kinder
+";;keine Kinder;; ;nein;keine Kinder;"keine;1;2;3;4;5+";;;0; 
+Repertorisation;Kontakt zu Kindern (1=gut, 10=schlecht) ;;8;;10;ja;8;"1;2;3;4;5;6;7;8;9;10";;;0;0
+Repertorisation;Ist-Situation des Patienten (im A1 nicht abgefragt);;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Carcinom;;;;10;ja;Ja, Carcinom;"Ja, Carcinom; kein Befund";;;0;0
+Repertorisation;Colitis Ulcerosa;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Divertikulitis;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Morbus Crohn;;;;11;ja;Ja, Morbus Crohn;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Diabetes;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Autoimmune Erkrankung;;;;0;ja;0;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Chemotherapie;;;;12;ja;Ja, Chemotherapie;"ja;nein";;;0;0
+Repertorisation;Krankheit 1 [freies Textfeld];;;;13;ja;0;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Krankheit 2 [freies Textfeld];;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Krankheit 3 [freies Textfeld];;;;0;ja;0;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Krankheit Platzhalter;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Krankheit Platzhalter;;;;0;ja;0;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Krankheit Platzhalter;;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Wird Blutverdünner eingenommen?;;;;0;ja;0;"Ja, Morbus Crohn; kein Befund";;;0;0
+Repertorisation;Medikamente [freies Textfeld];;;;0;ja;0;"ja;nein";;;0;0
+Repertorisation;Gesundheitszustand ;;;;0;ja;2️⃣ klassischer Patient – Symptome beeinträchtigen den Alltag spürbar;"…;…";;;0;0
+Repertorisation;Finanzielle Situation;;;;0;ja;1️⃣ Light – Nur das Nötigste, finanziell sehr angespannt;"…;…";;;0;0
+Repertorisation;Verfügbarkeit - Zeit und Ort;;;;0;ja;3️⃣ Basis G – Kann nur 14 tägig kommen - 4x;"…;…";;;0;0
+Repertorisation;Schwanger;;;;0;ja;0;"…;…";;;0;0
+Repertorisation;Sonstiges [freies Textfeld];;;;0;ja;0;"…;…";;;0;0
