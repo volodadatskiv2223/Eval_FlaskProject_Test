@@ -19,6 +19,12 @@ class FileGenerator:
     
     def _create_html(self):
         """Erstellt die HTML-Vorlage"""
+        # Bestehende Datei NIEMALS überschreiben
+        target_path = 'templates/index.html'
+        if os.path.exists(target_path):
+            # Zur Transparenz eine kurze Nachricht ausgeben
+            print(f"Überspringe Erstellung von {target_path} (bereits vorhanden)")
+            return
         html_content = '''<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -118,20 +124,24 @@ class FileGenerator:
                 html_content = html_content.replace('</body>', nav_html + '\n</body>')
             except ImportError:
                 print("WARNUNG: navigation_sidebar.py nicht gefunden.")
-        
-        with open('templates/index.html', 'w', encoding='utf-8') as f:
+        with open(target_path, 'w', encoding='utf-8') as f:
             f.write(html_content)
     
     def _create_css(self):
         """Erstellt oder kopiert CSS"""
-        # Wenn styles.css existiert, diese verwenden
+        target_path = 'static/css/styles.css'
+        # Bestehende Datei NIEMALS überschreiben
+        if os.path.exists(target_path):
+            print(f"Überspringe Erstellung von {target_path} (bereits vorhanden)")
+            return
+
+        # Wenn eine Root-styles.css existiert, diese als Quelle verwenden, sonst Minimal CSS
         if os.path.exists('styles.css'):
             with open('styles.css', 'r', encoding='utf-8') as source:
                 css_content = source.read()
         else:
-            # Minimal CSS
             css_content = self._get_minimal_css()
-        
+
         # Navigation CSS hinzufügen wenn aktiviert
         if self.enable_navigation:
             try:
@@ -139,16 +149,22 @@ class FileGenerator:
                 css_content += "\n\n" + get_navigation_css()
             except ImportError:
                 pass
-        
-        with open('static/css/styles.css', 'w', encoding='utf-8') as f:
+
+        with open(target_path, 'w', encoding='utf-8') as f:
             f.write(css_content)
     
     def _create_js(self):
         """Erstellt JavaScript Datei"""
+        target_path = 'static/js/app.js'
+        # Bestehende Datei NIEMALS überschreiben
+        if os.path.exists(target_path):
+            print(f"Überspringe Erstellung von {target_path} (bereits vorhanden)")
+            return
+
         # JS aus separater Datei laden
         from app_javascript import get_app_js
         js_content = get_app_js()
-        
+
         # Navigation JS hinzufügen wenn aktiviert
         if self.enable_navigation:
             try:
@@ -156,8 +172,8 @@ class FileGenerator:
                 js_content += "\n\n" + get_navigation_js()
             except ImportError:
                 pass
-        
-        with open('static/js/app.js', 'w', encoding='utf-8') as f:
+
+        with open(target_path, 'w', encoding='utf-8') as f:
             f.write(js_content)
     
     def _get_minimal_css(self):
